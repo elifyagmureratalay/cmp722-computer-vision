@@ -32,3 +32,9 @@ runs/
 
 # IDE
 .vscode/
+
+# LaTeX temporary files
+*.aux
+*.bbl
+*.blg
+*.log
