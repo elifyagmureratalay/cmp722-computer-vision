@@ -1,0 +1,56 @@
+{
+    "experiment": {
+        "name": "linear_probe",
+        "method": "frozen_encoder_linear_probing",
+        "seed": 123,
+        "pilot": false,
+        "supplementary": true
+    },
+    "data": {
+        "dataset": "STL10",
+        "label_fraction": 25,
+        "batch_size": 64,
+        "num_workers": 0,
+        "image_size": 96,
+        "num_classes": 10,
+        "evaluation_split": "validation"
+    },
+    "model": {
+        "architecture": "resnet18",
+        "initialization": "simclr",
+        "feature_dim": 512,
+        "freeze_encoder": true,
+        "freeze_batch_norm": true,
+        "classifier": "linear",
+        "expected_total_parameters": 11181642,
+        "expected_trainable_parameters": 5130,
+        "expected_frozen_parameters": 11176512,
+        "imagenet_weights": "IMAGENET1K_V1",
+        "simclr": {
+            "encoder_checkpoint": "checkpoints/simclr_b256_e50_seed42/encoder_final.pt",
+            "encoder_checkpoint_epoch": 50
+        }
+    },
+    "training": {
+        "epochs": 50,
+        "learning_rate": 0.001,
+        "min_learning_rate": 1e-06,
+        "weight_decay": 0.0001,
+        "optimizer": "adamw",
+        "loss": "cross_entropy",
+        "scheduler": "cosine_annealing",
+        "early_stopping_patience": 10,
+        "selection_metric": "macro_f1",
+        "verify_encoder_every_epoch": true
+    },
+    "evaluation": {
+        "official_test": false,
+        "verify_best_checkpoint": true
+    },
+    "output": {
+        "checkpoint_dir": "checkpoints/linear_probe",
+        "metrics_dir": "results/metrics/linear_probe",
+        "figures_dir": "results/figures/linear_probe",
+        "logs_dir": "results/logs/linear_probe"
+    }
+}

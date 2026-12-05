@@ -1,0 +1,2470 @@
+{
+    "expected_checkpoints": 36,
+    "processed_checkpoints": 36,
+    "passed_checkpoints": 36,
+    "failed_checkpoints": 0,
+    "evaluation_split": "validation",
+    "validation_samples_per_run": 1000,
+    "metrics_per_run": [
+        "loss",
+        "accuracy",
+        "macro_f1",
+        "macro_precision",
+        "macro_recall",
+        "weighted_f1"
+    ],
+    "device": "mps",
+    "duration_seconds": 26.778027624997776,
+    "test_evaluated": false,
+    "status": "passed",
+    "results": [
+        {
+            "run_name": "baseline_f10_seed42",
+            "method": "Scratch",
+            "seed": 42,
+            "label_fraction": 10,
+            "checkpoint_epoch": 37,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 2.304894416809082,
+                    "actual": 2.304894416809082,
+                    "summary_value": 2.304894416809082,
+                    "aggregated_value": 2.304894416809082,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.46,
+                    "actual": 0.46,
+                    "summary_value": 0.46,
+                    "aggregated_value": 0.46,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.45736726817849566,
+                    "actual": 0.45736726817849566,
+                    "summary_value": 0.45736726817849566,
+                    "aggregated_value": 0.45736726817849566,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.45639616227547525,
+                    "actual": 0.45639616227547525,
+                    "summary_value": 0.45639616227547525,
+                    "aggregated_value": 0.45639616227547525,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.4600000000000001,
+                    "actual": 0.4600000000000001,
+                    "summary_value": 0.4600000000000001,
+                    "aggregated_value": 0.4600000000000001,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.45736726817849577,
+                    "actual": 0.45736726817849577,
+                    "summary_value": 0.45736726817849577,
+                    "aggregated_value": 0.45736726817849577,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "baseline_f10_seed123",
+            "method": "Scratch",
+            "seed": 123,
+            "label_fraction": 10,
+            "checkpoint_epoch": 47,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 2.3692288055419923,
+                    "actual": 2.3692288055419923,
+                    "summary_value": 2.3692288055419923,
+                    "aggregated_value": 2.3692288055419923,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.462,
+                    "actual": 0.462,
+                    "summary_value": 0.462,
+                    "aggregated_value": 0.462,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.4557130671157924,
+                    "actual": 0.4557130671157924,
+                    "summary_value": 0.4557130671157924,
+                    "aggregated_value": 0.4557130671157924,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.45527283460724305,
+                    "actual": 0.45527283460724305,
+                    "summary_value": 0.45527283460724305,
+                    "aggregated_value": 0.45527283460724305,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.462,
+                    "actual": 0.462,
+                    "summary_value": 0.462,
+                    "aggregated_value": 0.462,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.45571306711579224,
+                    "actual": 0.45571306711579224,
+                    "summary_value": 0.45571306711579224,
+                    "aggregated_value": 0.45571306711579224,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "baseline_f10_seed3407",
+            "method": "Scratch",
+            "seed": 3407,
+            "label_fraction": 10,
+            "checkpoint_epoch": 42,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 2.307492681503296,
+                    "actual": 2.307492681503296,
+                    "summary_value": 2.307492681503296,
+                    "aggregated_value": 2.307492681503296,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.471,
+                    "actual": 0.471,
+                    "summary_value": 0.471,
+                    "aggregated_value": 0.471,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.466031678264973,
+                    "actual": 0.466031678264973,
+                    "summary_value": 0.466031678264973,
+                    "aggregated_value": 0.466031678264973,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.4672268263481868,
+                    "actual": 0.4672268263481868,
+                    "summary_value": 0.4672268263481868,
+                    "aggregated_value": 0.4672268263481868,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.471,
+                    "actual": 0.471,
+                    "summary_value": 0.471,
+                    "aggregated_value": 0.471,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.46603167826497294,
+                    "actual": 0.46603167826497294,
+                    "summary_value": 0.46603167826497294,
+                    "aggregated_value": 0.46603167826497294,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "baseline_f25_seed42",
+            "method": "Scratch",
+            "seed": 42,
+            "label_fraction": 25,
+            "checkpoint_epoch": 39,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 2.0790685691833497,
+                    "actual": 2.0790685691833497,
+                    "summary_value": 2.0790685691833497,
+                    "aggregated_value": 2.0790685691833497,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.55,
+                    "actual": 0.55,
+                    "summary_value": 0.55,
+                    "aggregated_value": 0.55,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.5464289359844626,
+                    "actual": 0.5464289359844626,
+                    "summary_value": 0.5464289359844626,
+                    "aggregated_value": 0.5464289359844626,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.5450124972678376,
+                    "actual": 0.5450124972678376,
+                    "summary_value": 0.5450124972678376,
+                    "aggregated_value": 0.5450124972678376,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.55,
+                    "actual": 0.55,
+                    "summary_value": 0.55,
+                    "aggregated_value": 0.55,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.5464289359844625,
+                    "actual": 0.5464289359844625,
+                    "summary_value": 0.5464289359844625,
+                    "aggregated_value": 0.5464289359844625,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "baseline_f25_seed123",
+            "method": "Scratch",
+            "seed": 123,
+            "label_fraction": 25,
+            "checkpoint_epoch": 38,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 2.0315260429382325,
+                    "actual": 2.0315260429382325,
+                    "summary_value": 2.0315260429382325,
+                    "aggregated_value": 2.0315260429382325,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.537,
+                    "actual": 0.537,
+                    "summary_value": 0.537,
+                    "aggregated_value": 0.537,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.5318909862938466,
+                    "actual": 0.5318909862938466,
+                    "summary_value": 0.5318909862938466,
+                    "aggregated_value": 0.5318909862938466,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.5330848642286556,
+                    "actual": 0.5330848642286556,
+                    "summary_value": 0.5330848642286556,
+                    "aggregated_value": 0.5330848642286556,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.537,
+                    "actual": 0.537,
+                    "summary_value": 0.537,
+                    "aggregated_value": 0.537,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.5318909862938465,
+                    "actual": 0.5318909862938465,
+                    "summary_value": 0.5318909862938465,
+                    "aggregated_value": 0.5318909862938465,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "baseline_f25_seed3407",
+            "method": "Scratch",
+            "seed": 3407,
+            "label_fraction": 25,
+            "checkpoint_epoch": 13,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 1.630867935180664,
+                    "actual": 1.630867935180664,
+                    "summary_value": 1.630867935180664,
+                    "aggregated_value": 1.630867935180664,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.505,
+                    "actual": 0.505,
+                    "summary_value": 0.505,
+                    "aggregated_value": 0.505,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.49685686872545354,
+                    "actual": 0.49685686872545354,
+                    "summary_value": 0.49685686872545354,
+                    "aggregated_value": 0.49685686872545354,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.5079124082322597,
+                    "actual": 0.5079124082322597,
+                    "summary_value": 0.5079124082322597,
+                    "aggregated_value": 0.5079124082322597,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.505,
+                    "actual": 0.505,
+                    "summary_value": 0.505,
+                    "aggregated_value": 0.505,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.49685686872545354,
+                    "actual": 0.49685686872545354,
+                    "summary_value": 0.49685686872545354,
+                    "aggregated_value": 0.49685686872545354,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "baseline_f50_seed42",
+            "method": "Scratch",
+            "seed": 42,
+            "label_fraction": 50,
+            "checkpoint_epoch": 32,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 1.4956601810455323,
+                    "actual": 1.4956601810455323,
+                    "summary_value": 1.4956601810455323,
+                    "aggregated_value": 1.4956601810455323,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.622,
+                    "actual": 0.622,
+                    "summary_value": 0.622,
+                    "aggregated_value": 0.622,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.6216293923851522,
+                    "actual": 0.6216293923851522,
+                    "summary_value": 0.6216293923851522,
+                    "aggregated_value": 0.6216293923851522,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.6247888658904945,
+                    "actual": 0.6247888658904945,
+                    "summary_value": 0.6247888658904945,
+                    "aggregated_value": 0.6247888658904945,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.622,
+                    "actual": 0.622,
+                    "summary_value": 0.622,
+                    "aggregated_value": 0.622,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.6216293923851521,
+                    "actual": 0.6216293923851521,
+                    "summary_value": 0.6216293923851521,
+                    "aggregated_value": 0.6216293923851521,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "baseline_f50_seed123",
+            "method": "Scratch",
+            "seed": 123,
+            "label_fraction": 50,
+            "checkpoint_epoch": 20,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 1.2778427124023437,
+                    "actual": 1.2778427124023437,
+                    "summary_value": 1.2778427124023437,
+                    "aggregated_value": 1.2778427124023437,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.606,
+                    "actual": 0.606,
+                    "summary_value": 0.606,
+                    "aggregated_value": 0.606,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.6045219462436706,
+                    "actual": 0.6045219462436706,
+                    "summary_value": 0.6045219462436706,
+                    "aggregated_value": 0.6045219462436706,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.6156789813369692,
+                    "actual": 0.6156789813369692,
+                    "summary_value": 0.6156789813369692,
+                    "aggregated_value": 0.6156789813369692,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.606,
+                    "actual": 0.606,
+                    "summary_value": 0.606,
+                    "aggregated_value": 0.606,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.6045219462436706,
+                    "actual": 0.6045219462436706,
+                    "summary_value": 0.6045219462436706,
+                    "aggregated_value": 0.6045219462436706,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "baseline_f50_seed3407",
+            "method": "Scratch",
+            "seed": 3407,
+            "label_fraction": 50,
+            "checkpoint_epoch": 42,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 1.6917218990325928,
+                    "actual": 1.6917218990325928,
+                    "summary_value": 1.6917218990325928,
+                    "aggregated_value": 1.6917218990325928,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.624,
+                    "actual": 0.624,
+                    "summary_value": 0.624,
+                    "aggregated_value": 0.624,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.6205774035536443,
+                    "actual": 0.6205774035536443,
+                    "summary_value": 0.6205774035536443,
+                    "aggregated_value": 0.6205774035536443,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.6237626610284424,
+                    "actual": 0.6237626610284424,
+                    "summary_value": 0.6237626610284424,
+                    "aggregated_value": 0.6237626610284424,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.624,
+                    "actual": 0.624,
+                    "summary_value": 0.624,
+                    "aggregated_value": 0.624,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.6205774035536442,
+                    "actual": 0.6205774035536442,
+                    "summary_value": 0.6205774035536442,
+                    "aggregated_value": 0.6205774035536442,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "baseline_f100_seed42",
+            "method": "Scratch",
+            "seed": 42,
+            "label_fraction": 100,
+            "checkpoint_epoch": 40,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 1.2924129571914673,
+                    "actual": 1.2924129571914673,
+                    "summary_value": 1.2924129571914673,
+                    "aggregated_value": 1.2924129571914673,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.704,
+                    "actual": 0.704,
+                    "summary_value": 0.704,
+                    "aggregated_value": 0.704,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.7019401983715452,
+                    "actual": 0.7019401983715452,
+                    "summary_value": 0.7019401983715452,
+                    "aggregated_value": 0.7019401983715452,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.7019181700057066,
+                    "actual": 0.7019181700057066,
+                    "summary_value": 0.7019181700057066,
+                    "aggregated_value": 0.7019181700057066,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.704,
+                    "actual": 0.704,
+                    "summary_value": 0.704,
+                    "aggregated_value": 0.704,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.7019401983715452,
+                    "actual": 0.7019401983715452,
+                    "summary_value": 0.7019401983715452,
+                    "aggregated_value": 0.7019401983715452,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "baseline_f100_seed123",
+            "method": "Scratch",
+            "seed": 123,
+            "label_fraction": 100,
+            "checkpoint_epoch": 31,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 1.1585257396697999,
+                    "actual": 1.1585257396697999,
+                    "summary_value": 1.1585257396697999,
+                    "aggregated_value": 1.1585257396697999,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.704,
+                    "actual": 0.704,
+                    "summary_value": 0.704,
+                    "aggregated_value": 0.704,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.7025501301978057,
+                    "actual": 0.7025501301978057,
+                    "summary_value": 0.7025501301978057,
+                    "aggregated_value": 0.7025501301978057,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.7068266990040107,
+                    "actual": 0.7068266990040107,
+                    "summary_value": 0.7068266990040107,
+                    "aggregated_value": 0.7068266990040107,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.7040000000000001,
+                    "actual": 0.7040000000000001,
+                    "summary_value": 0.7040000000000001,
+                    "aggregated_value": 0.7040000000000001,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.7025501301978058,
+                    "actual": 0.7025501301978058,
+                    "summary_value": 0.7025501301978058,
+                    "aggregated_value": 0.7025501301978058,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "baseline_f100_seed3407",
+            "method": "Scratch",
+            "seed": 3407,
+            "label_fraction": 100,
+            "checkpoint_epoch": 33,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 1.2525526895523071,
+                    "actual": 1.2525526895523071,
+                    "summary_value": 1.2525526895523071,
+                    "aggregated_value": 1.2525526895523071,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.708,
+                    "actual": 0.708,
+                    "summary_value": 0.708,
+                    "aggregated_value": 0.708,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.7071984456868408,
+                    "actual": 0.7071984456868408,
+                    "summary_value": 0.7071984456868408,
+                    "aggregated_value": 0.7071984456868408,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.712595731820542,
+                    "actual": 0.712595731820542,
+                    "summary_value": 0.712595731820542,
+                    "aggregated_value": 0.712595731820542,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.708,
+                    "actual": 0.708,
+                    "summary_value": 0.708,
+                    "aggregated_value": 0.708,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.7071984456868408,
+                    "actual": 0.7071984456868408,
+                    "summary_value": 0.7071984456868408,
+                    "aggregated_value": 0.7071984456868408,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f10_seed42",
+            "method": "ImageNet",
+            "seed": 42,
+            "label_fraction": 10,
+            "checkpoint_epoch": 23,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.6074438271522522,
+                    "actual": 0.6074438271522522,
+                    "summary_value": 0.6074438271522522,
+                    "aggregated_value": 0.6074438271522522,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.788,
+                    "actual": 0.788,
+                    "summary_value": 0.788,
+                    "aggregated_value": 0.788,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.7861400205517194,
+                    "actual": 0.7861400205517194,
+                    "summary_value": 0.7861400205517194,
+                    "aggregated_value": 0.7861400205517194,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.7900820740369532,
+                    "actual": 0.7900820740369532,
+                    "summary_value": 0.7900820740369532,
+                    "aggregated_value": 0.7900820740369532,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.788,
+                    "actual": 0.788,
+                    "summary_value": 0.788,
+                    "aggregated_value": 0.788,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.7861400205517194,
+                    "actual": 0.7861400205517194,
+                    "summary_value": 0.7861400205517194,
+                    "aggregated_value": 0.7861400205517194,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f10_seed123",
+            "method": "ImageNet",
+            "seed": 123,
+            "label_fraction": 10,
+            "checkpoint_epoch": 38,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.6478785257339478,
+                    "actual": 0.6478785257339478,
+                    "summary_value": 0.6478785257339478,
+                    "aggregated_value": 0.6478785257339478,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.799,
+                    "actual": 0.799,
+                    "summary_value": 0.799,
+                    "aggregated_value": 0.799,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.7956412794798089,
+                    "actual": 0.7956412794798089,
+                    "summary_value": 0.7956412794798089,
+                    "aggregated_value": 0.7956412794798089,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.7992224577510427,
+                    "actual": 0.7992224577510427,
+                    "summary_value": 0.7992224577510427,
+                    "aggregated_value": 0.7992224577510427,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.7989999999999999,
+                    "actual": 0.7989999999999999,
+                    "summary_value": 0.7989999999999999,
+                    "aggregated_value": 0.7989999999999999,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.7956412794798089,
+                    "actual": 0.7956412794798089,
+                    "summary_value": 0.7956412794798089,
+                    "aggregated_value": 0.7956412794798089,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f10_seed3407",
+            "method": "ImageNet",
+            "seed": 3407,
+            "label_fraction": 10,
+            "checkpoint_epoch": 21,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.6121416444778442,
+                    "actual": 0.6121416444778442,
+                    "summary_value": 0.6121416444778442,
+                    "aggregated_value": 0.6121416444778442,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.805,
+                    "actual": 0.805,
+                    "summary_value": 0.805,
+                    "aggregated_value": 0.805,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.8020364500924133,
+                    "actual": 0.8020364500924133,
+                    "summary_value": 0.8020364500924133,
+                    "aggregated_value": 0.8020364500924133,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.8047033997917712,
+                    "actual": 0.8047033997917712,
+                    "summary_value": 0.8047033997917712,
+                    "aggregated_value": 0.8047033997917712,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.805,
+                    "actual": 0.805,
+                    "summary_value": 0.805,
+                    "aggregated_value": 0.805,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.8020364500924132,
+                    "actual": 0.8020364500924132,
+                    "summary_value": 0.8020364500924132,
+                    "aggregated_value": 0.8020364500924132,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f25_seed42",
+            "method": "ImageNet",
+            "seed": 42,
+            "label_fraction": 25,
+            "checkpoint_epoch": 13,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.46009105014801027,
+                    "actual": 0.46009105014801027,
+                    "summary_value": 0.46009105014801027,
+                    "aggregated_value": 0.46009105014801027,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.858,
+                    "actual": 0.858,
+                    "summary_value": 0.858,
+                    "aggregated_value": 0.858,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.8577498373287531,
+                    "actual": 0.8577498373287531,
+                    "summary_value": 0.8577498373287531,
+                    "aggregated_value": 0.8577498373287531,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.8579433515854269,
+                    "actual": 0.8579433515854269,
+                    "summary_value": 0.8579433515854269,
+                    "aggregated_value": 0.8579433515854269,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.858,
+                    "actual": 0.858,
+                    "summary_value": 0.858,
+                    "aggregated_value": 0.858,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.8577498373287531,
+                    "actual": 0.8577498373287531,
+                    "summary_value": 0.8577498373287531,
+                    "aggregated_value": 0.8577498373287531,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f25_seed123",
+            "method": "ImageNet",
+            "seed": 123,
+            "label_fraction": 25,
+            "checkpoint_epoch": 14,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.4693547983169556,
+                    "actual": 0.4693547983169556,
+                    "summary_value": 0.4693547983169556,
+                    "aggregated_value": 0.4693547983169556,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.865,
+                    "actual": 0.865,
+                    "summary_value": 0.865,
+                    "aggregated_value": 0.865,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.8645558405278123,
+                    "actual": 0.8645558405278123,
+                    "summary_value": 0.8645558405278123,
+                    "aggregated_value": 0.8645558405278123,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.8651271962594492,
+                    "actual": 0.8651271962594492,
+                    "summary_value": 0.8651271962594492,
+                    "aggregated_value": 0.8651271962594492,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.865,
+                    "actual": 0.865,
+                    "summary_value": 0.865,
+                    "aggregated_value": 0.865,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.8645558405278125,
+                    "actual": 0.8645558405278125,
+                    "summary_value": 0.8645558405278125,
+                    "aggregated_value": 0.8645558405278125,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f25_seed3407",
+            "method": "ImageNet",
+            "seed": 3407,
+            "label_fraction": 25,
+            "checkpoint_epoch": 10,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.4429693078994751,
+                    "actual": 0.4429693078994751,
+                    "summary_value": 0.4429693078994751,
+                    "aggregated_value": 0.4429693078994751,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.866,
+                    "actual": 0.866,
+                    "summary_value": 0.866,
+                    "aggregated_value": 0.866,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.8663009478541431,
+                    "actual": 0.8663009478541431,
+                    "summary_value": 0.8663009478541431,
+                    "aggregated_value": 0.8663009478541431,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.8675221112464879,
+                    "actual": 0.8675221112464879,
+                    "summary_value": 0.8675221112464879,
+                    "aggregated_value": 0.8675221112464879,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.866,
+                    "actual": 0.866,
+                    "summary_value": 0.866,
+                    "aggregated_value": 0.866,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.8663009478541431,
+                    "actual": 0.8663009478541431,
+                    "summary_value": 0.8663009478541431,
+                    "aggregated_value": 0.8663009478541431,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f50_seed42",
+            "method": "ImageNet",
+            "seed": 42,
+            "label_fraction": 50,
+            "checkpoint_epoch": 17,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.4070731067657471,
+                    "actual": 0.4070731067657471,
+                    "summary_value": 0.4070731067657471,
+                    "aggregated_value": 0.4070731067657471,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.885,
+                    "actual": 0.885,
+                    "summary_value": 0.885,
+                    "aggregated_value": 0.885,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.8850073832342202,
+                    "actual": 0.8850073832342202,
+                    "summary_value": 0.8850073832342202,
+                    "aggregated_value": 0.8850073832342202,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.8861227433929153,
+                    "actual": 0.8861227433929153,
+                    "summary_value": 0.8861227433929153,
+                    "aggregated_value": 0.8861227433929153,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.885,
+                    "actual": 0.885,
+                    "summary_value": 0.885,
+                    "aggregated_value": 0.885,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.8850073832342202,
+                    "actual": 0.8850073832342202,
+                    "summary_value": 0.8850073832342202,
+                    "aggregated_value": 0.8850073832342202,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f50_seed123",
+            "method": "ImageNet",
+            "seed": 123,
+            "label_fraction": 50,
+            "checkpoint_epoch": 17,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.4120546760559082,
+                    "actual": 0.4120546760559082,
+                    "summary_value": 0.4120546760559082,
+                    "aggregated_value": 0.4120546760559082,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.881,
+                    "actual": 0.881,
+                    "summary_value": 0.881,
+                    "aggregated_value": 0.881,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.8804171248163726,
+                    "actual": 0.8804171248163726,
+                    "summary_value": 0.8804171248163726,
+                    "aggregated_value": 0.8804171248163726,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.8808650538369829,
+                    "actual": 0.8808650538369829,
+                    "summary_value": 0.8808650538369829,
+                    "aggregated_value": 0.8808650538369829,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.881,
+                    "actual": 0.881,
+                    "summary_value": 0.881,
+                    "aggregated_value": 0.881,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.8804171248163727,
+                    "actual": 0.8804171248163727,
+                    "summary_value": 0.8804171248163727,
+                    "aggregated_value": 0.8804171248163727,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f50_seed3407",
+            "method": "ImageNet",
+            "seed": 3407,
+            "label_fraction": 50,
+            "checkpoint_epoch": 33,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.39275694990158083,
+                    "actual": 0.39275694990158083,
+                    "summary_value": 0.39275694990158083,
+                    "aggregated_value": 0.39275694990158083,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.891,
+                    "actual": 0.891,
+                    "summary_value": 0.891,
+                    "aggregated_value": 0.891,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.8905039375346948,
+                    "actual": 0.8905039375346948,
+                    "summary_value": 0.8905039375346948,
+                    "aggregated_value": 0.8905039375346948,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.8914741590926681,
+                    "actual": 0.8914741590926681,
+                    "summary_value": 0.8914741590926681,
+                    "aggregated_value": 0.8914741590926681,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.891,
+                    "actual": 0.891,
+                    "summary_value": 0.891,
+                    "aggregated_value": 0.891,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.8905039375346949,
+                    "actual": 0.8905039375346949,
+                    "summary_value": 0.8905039375346949,
+                    "aggregated_value": 0.8905039375346949,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f100_seed42",
+            "method": "ImageNet",
+            "seed": 42,
+            "label_fraction": 100,
+            "checkpoint_epoch": 17,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.36257305669784545,
+                    "actual": 0.36257305669784545,
+                    "summary_value": 0.36257305669784545,
+                    "aggregated_value": 0.36257305669784545,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.903,
+                    "actual": 0.903,
+                    "summary_value": 0.903,
+                    "aggregated_value": 0.903,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.9028573954220409,
+                    "actual": 0.9028573954220409,
+                    "summary_value": 0.9028573954220409,
+                    "aggregated_value": 0.9028573954220409,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.903504025357801,
+                    "actual": 0.903504025357801,
+                    "summary_value": 0.903504025357801,
+                    "aggregated_value": 0.903504025357801,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.9030000000000001,
+                    "actual": 0.9030000000000001,
+                    "summary_value": 0.9030000000000001,
+                    "aggregated_value": 0.9030000000000001,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.9028573954220409,
+                    "actual": 0.9028573954220409,
+                    "summary_value": 0.9028573954220409,
+                    "aggregated_value": 0.9028573954220409,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f100_seed123",
+            "method": "ImageNet",
+            "seed": 123,
+            "label_fraction": 100,
+            "checkpoint_epoch": 13,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.353428231716156,
+                    "actual": 0.353428231716156,
+                    "summary_value": 0.353428231716156,
+                    "aggregated_value": 0.353428231716156,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.906,
+                    "actual": 0.906,
+                    "summary_value": 0.906,
+                    "aggregated_value": 0.906,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.9054330837221316,
+                    "actual": 0.9054330837221316,
+                    "summary_value": 0.9054330837221316,
+                    "aggregated_value": 0.9054330837221316,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.9062878575377529,
+                    "actual": 0.9062878575377529,
+                    "summary_value": 0.9062878575377529,
+                    "aggregated_value": 0.9062878575377529,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.9059999999999999,
+                    "actual": 0.9059999999999999,
+                    "summary_value": 0.9059999999999999,
+                    "aggregated_value": 0.9059999999999999,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.9054330837221316,
+                    "actual": 0.9054330837221316,
+                    "summary_value": 0.9054330837221316,
+                    "aggregated_value": 0.9054330837221316,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "transfer_f100_seed3407",
+            "method": "ImageNet",
+            "seed": 3407,
+            "label_fraction": 100,
+            "checkpoint_epoch": 10,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.2967343771457672,
+                    "actual": 0.2967343771457672,
+                    "summary_value": 0.2967343771457672,
+                    "aggregated_value": 0.2967343771457672,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.912,
+                    "actual": 0.912,
+                    "summary_value": 0.912,
+                    "aggregated_value": 0.912,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.9117815851845441,
+                    "actual": 0.9117815851845441,
+                    "summary_value": 0.9117815851845441,
+                    "aggregated_value": 0.9117815851845441,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.9134262414177025,
+                    "actual": 0.9134262414177025,
+                    "summary_value": 0.9134262414177025,
+                    "aggregated_value": 0.9134262414177025,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.9119999999999999,
+                    "actual": 0.9119999999999999,
+                    "summary_value": 0.9119999999999999,
+                    "aggregated_value": 0.9119999999999999,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.9117815851845439,
+                    "actual": 0.9117815851845439,
+                    "summary_value": 0.9117815851845439,
+                    "aggregated_value": 0.9117815851845439,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f10_seed42",
+            "method": "SimCLR",
+            "seed": 42,
+            "label_fraction": 10,
+            "checkpoint_epoch": 30,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 1.0138247184753417,
+                    "actual": 1.0138247184753417,
+                    "summary_value": 1.0138247184753417,
+                    "aggregated_value": 1.0138247184753417,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.666,
+                    "actual": 0.666,
+                    "summary_value": 0.666,
+                    "aggregated_value": 0.666,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.6638329797982767,
+                    "actual": 0.6638329797982767,
+                    "summary_value": 0.6638329797982767,
+                    "aggregated_value": 0.6638329797982767,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.6647966968653204,
+                    "actual": 0.6647966968653204,
+                    "summary_value": 0.6647966968653204,
+                    "aggregated_value": 0.6647966968653204,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.666,
+                    "actual": 0.666,
+                    "summary_value": 0.666,
+                    "aggregated_value": 0.666,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.6638329797982767,
+                    "actual": 0.6638329797982767,
+                    "summary_value": 0.6638329797982767,
+                    "aggregated_value": 0.6638329797982767,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f10_seed123",
+            "method": "SimCLR",
+            "seed": 123,
+            "label_fraction": 10,
+            "checkpoint_epoch": 32,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.9895116882324219,
+                    "actual": 0.9895116882324219,
+                    "summary_value": 0.9895116882324219,
+                    "aggregated_value": 0.9895116882324219,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.657,
+                    "actual": 0.657,
+                    "summary_value": 0.657,
+                    "aggregated_value": 0.657,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.6519302726521357,
+                    "actual": 0.6519302726521357,
+                    "summary_value": 0.6519302726521357,
+                    "aggregated_value": 0.6519302726521357,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.6535197415918033,
+                    "actual": 0.6535197415918033,
+                    "summary_value": 0.6535197415918033,
+                    "aggregated_value": 0.6535197415918033,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.657,
+                    "actual": 0.657,
+                    "summary_value": 0.657,
+                    "aggregated_value": 0.657,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.6519302726521357,
+                    "actual": 0.6519302726521357,
+                    "summary_value": 0.6519302726521357,
+                    "aggregated_value": 0.6519302726521357,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f10_seed3407",
+            "method": "SimCLR",
+            "seed": 3407,
+            "label_fraction": 10,
+            "checkpoint_epoch": 27,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 1.0038347358703614,
+                    "actual": 1.0038347358703614,
+                    "summary_value": 1.0038347358703614,
+                    "aggregated_value": 1.0038347358703614,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.656,
+                    "actual": 0.656,
+                    "summary_value": 0.656,
+                    "aggregated_value": 0.656,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.6532379351041933,
+                    "actual": 0.6532379351041933,
+                    "summary_value": 0.6532379351041933,
+                    "aggregated_value": 0.6532379351041933,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.6524226052888648,
+                    "actual": 0.6524226052888648,
+                    "summary_value": 0.6524226052888648,
+                    "aggregated_value": 0.6524226052888648,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.656,
+                    "actual": 0.656,
+                    "summary_value": 0.656,
+                    "aggregated_value": 0.656,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.6532379351041931,
+                    "actual": 0.6532379351041931,
+                    "summary_value": 0.6532379351041931,
+                    "aggregated_value": 0.6532379351041931,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f25_seed42",
+            "method": "SimCLR",
+            "seed": 42,
+            "label_fraction": 25,
+            "checkpoint_epoch": 21,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.854831759929657,
+                    "actual": 0.854831759929657,
+                    "summary_value": 0.854831759929657,
+                    "aggregated_value": 0.854831759929657,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.7,
+                    "actual": 0.7,
+                    "summary_value": 0.7,
+                    "aggregated_value": 0.7,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.6988358641061708,
+                    "actual": 0.6988358641061708,
+                    "summary_value": 0.6988358641061708,
+                    "aggregated_value": 0.6988358641061708,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.7018445484050923,
+                    "actual": 0.7018445484050923,
+                    "summary_value": 0.7018445484050923,
+                    "aggregated_value": 0.7018445484050923,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.7,
+                    "actual": 0.7,
+                    "summary_value": 0.7,
+                    "aggregated_value": 0.7,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.6988358641061709,
+                    "actual": 0.6988358641061709,
+                    "summary_value": 0.6988358641061709,
+                    "aggregated_value": 0.6988358641061709,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f25_seed123",
+            "method": "SimCLR",
+            "seed": 123,
+            "label_fraction": 25,
+            "checkpoint_epoch": 11,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.8909774141311646,
+                    "actual": 0.8909774141311646,
+                    "summary_value": 0.8909774141311646,
+                    "aggregated_value": 0.8909774141311646,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.698,
+                    "actual": 0.698,
+                    "summary_value": 0.698,
+                    "aggregated_value": 0.698,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.6967827730029803,
+                    "actual": 0.6967827730029803,
+                    "summary_value": 0.6967827730029803,
+                    "aggregated_value": 0.6967827730029803,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.6998276814078134,
+                    "actual": 0.6998276814078134,
+                    "summary_value": 0.6998276814078134,
+                    "aggregated_value": 0.6998276814078134,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.698,
+                    "actual": 0.698,
+                    "summary_value": 0.698,
+                    "aggregated_value": 0.698,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.6967827730029802,
+                    "actual": 0.6967827730029802,
+                    "summary_value": 0.6967827730029802,
+                    "aggregated_value": 0.6967827730029802,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f25_seed3407",
+            "method": "SimCLR",
+            "seed": 3407,
+            "label_fraction": 25,
+            "checkpoint_epoch": 17,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.8629672994613647,
+                    "actual": 0.8629672994613647,
+                    "summary_value": 0.8629672994613647,
+                    "aggregated_value": 0.8629672994613647,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.69,
+                    "actual": 0.69,
+                    "summary_value": 0.69,
+                    "aggregated_value": 0.69,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.6890629167914236,
+                    "actual": 0.6890629167914236,
+                    "summary_value": 0.6890629167914236,
+                    "aggregated_value": 0.6890629167914236,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.6913449666805119,
+                    "actual": 0.6913449666805119,
+                    "summary_value": 0.6913449666805119,
+                    "aggregated_value": 0.6913449666805119,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.6900000000000001,
+                    "actual": 0.6900000000000001,
+                    "summary_value": 0.6900000000000001,
+                    "aggregated_value": 0.6900000000000001,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.6890629167914238,
+                    "actual": 0.6890629167914238,
+                    "summary_value": 0.6890629167914238,
+                    "aggregated_value": 0.6890629167914238,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f50_seed42",
+            "method": "SimCLR",
+            "seed": 42,
+            "label_fraction": 50,
+            "checkpoint_epoch": 31,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.767670467376709,
+                    "actual": 0.767670467376709,
+                    "summary_value": 0.767670467376709,
+                    "aggregated_value": 0.767670467376709,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.752,
+                    "actual": 0.752,
+                    "summary_value": 0.752,
+                    "aggregated_value": 0.752,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.7518999490362941,
+                    "actual": 0.7518999490362941,
+                    "summary_value": 0.7518999490362941,
+                    "aggregated_value": 0.7518999490362941,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.75382127762289,
+                    "actual": 0.75382127762289,
+                    "summary_value": 0.75382127762289,
+                    "aggregated_value": 0.75382127762289,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.752,
+                    "actual": 0.752,
+                    "summary_value": 0.752,
+                    "aggregated_value": 0.752,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.7518999490362941,
+                    "actual": 0.7518999490362941,
+                    "summary_value": 0.7518999490362941,
+                    "aggregated_value": 0.7518999490362941,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f50_seed123",
+            "method": "SimCLR",
+            "seed": 123,
+            "label_fraction": 50,
+            "checkpoint_epoch": 29,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.7993834714889526,
+                    "actual": 0.7993834714889526,
+                    "summary_value": 0.7993834714889526,
+                    "aggregated_value": 0.7993834714889526,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.745,
+                    "actual": 0.745,
+                    "summary_value": 0.745,
+                    "aggregated_value": 0.745,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.7438642923981198,
+                    "actual": 0.7438642923981198,
+                    "summary_value": 0.7438642923981198,
+                    "aggregated_value": 0.7438642923981198,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.748217376174338,
+                    "actual": 0.748217376174338,
+                    "summary_value": 0.748217376174338,
+                    "aggregated_value": 0.748217376174338,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.7449999999999999,
+                    "actual": 0.7449999999999999,
+                    "summary_value": 0.7449999999999999,
+                    "aggregated_value": 0.7449999999999999,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.7438642923981198,
+                    "actual": 0.7438642923981198,
+                    "summary_value": 0.7438642923981198,
+                    "aggregated_value": 0.7438642923981198,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f50_seed3407",
+            "method": "SimCLR",
+            "seed": 3407,
+            "label_fraction": 50,
+            "checkpoint_epoch": 35,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.7963056325912475,
+                    "actual": 0.7963056325912475,
+                    "summary_value": 0.7963056325912475,
+                    "aggregated_value": 0.7963056325912475,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.759,
+                    "actual": 0.759,
+                    "summary_value": 0.759,
+                    "aggregated_value": 0.759,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.7589085098717796,
+                    "actual": 0.7589085098717796,
+                    "summary_value": 0.7589085098717796,
+                    "aggregated_value": 0.7589085098717796,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.7616197913542238,
+                    "actual": 0.7616197913542238,
+                    "summary_value": 0.7616197913542238,
+                    "aggregated_value": 0.7616197913542238,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.759,
+                    "actual": 0.759,
+                    "summary_value": 0.759,
+                    "aggregated_value": 0.759,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.7589085098717796,
+                    "actual": 0.7589085098717796,
+                    "summary_value": 0.7589085098717796,
+                    "aggregated_value": 0.7589085098717796,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f100_seed42",
+            "method": "SimCLR",
+            "seed": 42,
+            "label_fraction": 100,
+            "checkpoint_epoch": 44,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.7639512825012207,
+                    "actual": 0.7639512825012207,
+                    "summary_value": 0.7639512825012207,
+                    "aggregated_value": 0.7639512825012207,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.785,
+                    "actual": 0.785,
+                    "summary_value": 0.785,
+                    "aggregated_value": 0.785,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.7846056164324026,
+                    "actual": 0.7846056164324026,
+                    "summary_value": 0.7846056164324026,
+                    "aggregated_value": 0.7846056164324026,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.7874541422015826,
+                    "actual": 0.7874541422015826,
+                    "summary_value": 0.7874541422015826,
+                    "aggregated_value": 0.7874541422015826,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.7849999999999999,
+                    "actual": 0.7849999999999999,
+                    "summary_value": 0.7849999999999999,
+                    "aggregated_value": 0.7849999999999999,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.7846056164324023,
+                    "actual": 0.7846056164324023,
+                    "summary_value": 0.7846056164324023,
+                    "aggregated_value": 0.7846056164324023,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f100_seed123",
+            "method": "SimCLR",
+            "seed": 123,
+            "label_fraction": 100,
+            "checkpoint_epoch": 33,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.7592263698577881,
+                    "actual": 0.7592263698577881,
+                    "summary_value": 0.7592263698577881,
+                    "aggregated_value": 0.7592263698577881,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.776,
+                    "actual": 0.776,
+                    "summary_value": 0.776,
+                    "aggregated_value": 0.776,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.775787618169194,
+                    "actual": 0.775787618169194,
+                    "summary_value": 0.775787618169194,
+                    "aggregated_value": 0.775787618169194,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.7799189253906319,
+                    "actual": 0.7799189253906319,
+                    "summary_value": 0.7799189253906319,
+                    "aggregated_value": 0.7799189253906319,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.776,
+                    "actual": 0.776,
+                    "summary_value": 0.776,
+                    "aggregated_value": 0.776,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.7757876181691941,
+                    "actual": 0.7757876181691941,
+                    "summary_value": 0.7757876181691941,
+                    "aggregated_value": 0.7757876181691941,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        },
+        {
+            "run_name": "simclr_finetune_f100_seed3407",
+            "method": "SimCLR",
+            "seed": 3407,
+            "label_fraction": 100,
+            "checkpoint_epoch": 30,
+            "parameters": 11181642,
+            "validation_samples": 1000,
+            "device": "mps",
+            "comparisons": {
+                "loss": {
+                    "expected": 0.7371053047180176,
+                    "actual": 0.7371053047180176,
+                    "summary_value": 0.7371053047180176,
+                    "aggregated_value": 0.7371053047180176,
+                    "absolute_difference": 0.0,
+                    "tolerance": 0.0001,
+                    "passed": true
+                },
+                "accuracy": {
+                    "expected": 0.781,
+                    "actual": 0.781,
+                    "summary_value": 0.781,
+                    "aggregated_value": 0.781,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_f1": {
+                    "expected": 0.7801953092464211,
+                    "actual": 0.7801953092464211,
+                    "summary_value": 0.7801953092464211,
+                    "aggregated_value": 0.7801953092464211,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_precision": {
+                    "expected": 0.7832830983761099,
+                    "actual": 0.7832830983761099,
+                    "summary_value": 0.7832830983761099,
+                    "aggregated_value": 0.7832830983761099,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "macro_recall": {
+                    "expected": 0.7809999999999999,
+                    "actual": 0.7809999999999999,
+                    "summary_value": 0.7809999999999999,
+                    "aggregated_value": 0.7809999999999999,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                },
+                "weighted_f1": {
+                    "expected": 0.7801953092464212,
+                    "actual": 0.7801953092464212,
+                    "summary_value": 0.7801953092464212,
+                    "aggregated_value": 0.7801953092464212,
+                    "absolute_difference": 0.0,
+                    "tolerance": 1e-06,
+                    "passed": true
+                }
+            },
+            "test_evaluated": false,
+            "status": "passed"
+        }
+    ]
+}

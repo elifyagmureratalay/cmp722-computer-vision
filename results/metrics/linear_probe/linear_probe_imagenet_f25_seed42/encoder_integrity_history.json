@@ -1,0 +1,227 @@
+[
+    {
+        "epoch": 1,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.025610541983041912,
+        "status": "passed"
+    },
+    {
+        "epoch": 2,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.022889209038112313,
+        "status": "passed"
+    },
+    {
+        "epoch": 3,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.0227222089888528,
+        "status": "passed"
+    },
+    {
+        "epoch": 4,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.025074834004044533,
+        "status": "passed"
+    },
+    {
+        "epoch": 5,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.023858292028307915,
+        "status": "passed"
+    },
+    {
+        "epoch": 6,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.02779662498505786,
+        "status": "passed"
+    },
+    {
+        "epoch": 7,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.023767917009536177,
+        "status": "passed"
+    },
+    {
+        "epoch": 8,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.023767457983922213,
+        "status": "passed"
+    },
+    {
+        "epoch": 9,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.02394370798720047,
+        "status": "passed"
+    },
+    {
+        "epoch": 10,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.023019791988190264,
+        "status": "passed"
+    },
+    {
+        "epoch": 11,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.02280870801769197,
+        "status": "passed"
+    },
+    {
+        "epoch": 12,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.023343583976384252,
+        "status": "passed"
+    },
+    {
+        "epoch": 13,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.023345333989709616,
+        "status": "passed"
+    },
+    {
+        "epoch": 14,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.022849708038847893,
+        "status": "passed"
+    },
+    {
+        "epoch": 15,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.022614375047851354,
+        "status": "passed"
+    },
+    {
+        "epoch": 16,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.023966167005710304,
+        "status": "passed"
+    },
+    {
+        "epoch": 17,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.02270308299921453,
+        "status": "passed"
+    },
+    {
+        "epoch": 18,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.023926957976073027,
+        "status": "passed"
+    },
+    {
+        "epoch": 19,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.02285250002751127,
+        "status": "passed"
+    },
+    {
+        "epoch": 20,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.02297562500461936,
+        "status": "passed"
+    },
+    {
+        "epoch": 21,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.024490415991749614,
+        "status": "passed"
+    },
+    {
+        "epoch": 22,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.02375166700221598,
+        "status": "passed"
+    },
+    {
+        "epoch": 23,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.022465999994892627,
+        "status": "passed"
+    },
+    {
+        "epoch": 24,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.02230775001225993,
+        "status": "passed"
+    },
+    {
+        "epoch": 25,
+        "verified_encoder_tensors": 120,
+        "encoder_state_unchanged": true,
+        "encoder_gradients_absent": true,
+        "encoder_eval_mode": true,
+        "verification_seconds": 0.022210458002518862,
+        "status": "passed"
+    }
+]

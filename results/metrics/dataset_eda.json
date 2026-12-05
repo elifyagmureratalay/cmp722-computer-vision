@@ -1,0 +1,48 @@
+{
+    "dataset": "STL-10",
+    "random_seed": 42,
+    "total_images": 113000,
+    "labeled_train": 5000,
+    "unlabeled_train": 100000,
+    "test": 8000,
+    "image_shape": [
+        3,
+        96,
+        96
+    ],
+    "num_classes": 10,
+    "classes": [
+        "airplane",
+        "bird",
+        "car",
+        "cat",
+        "deer",
+        "dog",
+        "horse",
+        "monkey",
+        "ship",
+        "truck"
+    ],
+    "balanced_classes": true,
+    "pixel_statistics_source": "official_train",
+    "pixel_statistics": {
+        "red": {
+            "mean": 0.44671062065972217,
+            "std": 0.26034097826623337,
+            "min": 0,
+            "max": 255
+        },
+        "green": {
+            "mean": 0.43980983983523964,
+            "std": 0.25657727311344364,
+            "min": 0,
+            "max": 255
+        },
+        "blue": {
+            "mean": 0.40664644709967324,
+            "std": 0.2712673814522553,
+            "min": 0,
+            "max": 255
+        }
+    }
+}

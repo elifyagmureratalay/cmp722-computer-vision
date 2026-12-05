@@ -1,0 +1,26 @@
+{
+    "architecture": "simclr_resnet18",
+    "initialization": "random",
+    "device": "mps",
+    "clean_ssl_images": 87447,
+    "batch_size": 128,
+    "temperature": 0.5,
+    "parameters": {
+        "total": 11505344,
+        "trainable": 11505344
+    },
+    "feature_shape": [
+        256,
+        512
+    ],
+    "projection_shape": [
+        256,
+        128
+    ],
+    "initial_loss": 5.548755645751953,
+    "uniform_similarity_reference_loss": 5.541263545158426,
+    "first_training_step_seconds": 1.3925110829877667,
+    "encoder_updated": true,
+    "projector_updated": true,
+    "status": "passed"
+}

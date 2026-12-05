@@ -1,0 +1,35 @@
+{
+    "expected_runs": 36,
+    "validated_runs": 36,
+    "aggregated_configurations": 12,
+    "paired_comparisons": 8,
+    "seeds": [
+        42,
+        123,
+        3407
+    ],
+    "label_fractions": [
+        10,
+        25,
+        50,
+        100
+    ],
+    "methods": [
+        "Scratch",
+        "ImageNet",
+        "SimCLR"
+    ],
+    "standard_deviation": "sample",
+    "ddof": 1,
+    "split": "validation",
+    "total_downstream_training_seconds": 3089.9630023317295,
+    "total_downstream_training_minutes": 51.49938337219549,
+    "simclr_pretraining_seed": 42,
+    "fixed_dataset_partitions": true,
+    "legacy_metadata_handled": [
+        "baseline_f100_seed42"
+    ],
+    "independent_checkpoint_verification": "not_performed_by_this_script",
+    "test_evaluated": false,
+    "status": "completed"
+}

@@ -1,0 +1,36 @@
+{
+    "experiment_name": "baseline_f100_seed42",
+    "method": "supervised_from_scratch",
+    "pilot": false,
+    "architecture": "resnet18",
+    "pretrained": false,
+    "device": "mps",
+    "seed": 42,
+    "label_fraction": 100,
+    "training_samples": 4000,
+    "validation_samples": 1000,
+    "parameters": {
+        "total": 11181642,
+        "trainable": 11181642
+    },
+    "epochs_requested": 50,
+    "epochs_completed": 50,
+    "early_stopping": true,
+    "best_epoch": 40,
+    "best_validation_metrics": {
+        "accuracy": 0.704,
+        "macro_precision": 0.7019181700057066,
+        "macro_recall": 0.704,
+        "macro_f1": 0.7019401983715452,
+        "weighted_f1": 0.7019401983715452,
+        "loss": 1.2924129571914673,
+        "num_samples": 1000,
+        "duration_seconds": 0.3714619579841383,
+        "images_per_second": 2692.0657109191807
+    },
+    "total_training_seconds": 220.80005879199598,
+    "mean_train_epoch_seconds": 3.787666811698582,
+    "mean_train_images_per_second": 1056.0590988746967,
+    "test_evaluated": false,
+    "status": "completed"
+}

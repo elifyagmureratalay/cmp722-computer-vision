@@ -1,0 +1,30 @@
+{
+    "experiment_name": "pilot_simclr_b256_e2_seed42",
+    "method": "self_supervised_contrastive",
+    "pilot": true,
+    "architecture": "simclr_resnet18",
+    "initialization": "random",
+    "device": "mps",
+    "seed": 42,
+    "batch_size": 256,
+    "ssl_images": 87447,
+    "parameters": {
+        "total": 11505344,
+        "trainable": 11505344
+    },
+    "epochs_requested": 2,
+    "epochs_completed": 2,
+    "best_epoch": 2,
+    "best_contrastive_loss": 5.058876170440853,
+    "final_contrastive_loss": 5.058876170440853,
+    "uniform_similarity_reference_loss": 6.236369590203704,
+    "total_training_seconds": 621.9622678740416,
+    "total_optimizer_steps": 682,
+    "total_image_presentations": 174592,
+    "total_view_presentations": 349184,
+    "mean_images_per_second": 280.7131770434124,
+    "encoder_exported": true,
+    "labels_used": false,
+    "test_evaluated": false,
+    "status": "completed"
+}

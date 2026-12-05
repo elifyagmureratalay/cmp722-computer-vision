@@ -1,0 +1,28 @@
+[
+    {
+        "epoch": 1,
+        "epoch_seed": 42,
+        "learning_rate": 0.001,
+        "loss": 5.388355738955859,
+        "num_samples": 87296,
+        "num_views": 174592,
+        "num_steps": 341,
+        "duration_seconds": 283.59453595796367,
+        "images_per_second": 307.81975296216433,
+        "views_per_second": 615.6395059243287,
+        "mean_step_seconds": 0.8316555306685152
+    },
+    {
+        "epoch": 2,
+        "epoch_seed": 43,
+        "learning_rate": 0.0005005000000000001,
+        "loss": 5.058876170440853,
+        "num_samples": 87296,
+        "num_views": 174592,
+        "num_steps": 341,
+        "duration_seconds": 338.3641545419814,
+        "images_per_second": 257.9942314461949,
+        "views_per_second": 515.9884628923897,
+        "mean_step_seconds": 0.9922702479236991
+    }
+]

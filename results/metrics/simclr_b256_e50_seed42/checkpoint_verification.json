@@ -1,0 +1,24 @@
+{
+    "experiment": "simclr_b256_e50_seed42",
+    "checkpoint_epoch": 50,
+    "completed_epochs": 50,
+    "optimizer_steps": 17050,
+    "initial_epoch_loss": 5.388355738955859,
+    "final_contrastive_loss": 4.614520189000015,
+    "encoder_parameters": {
+        "total": 11176512,
+        "trainable": 11176512
+    },
+    "feature_shape": [
+        8,
+        512
+    ],
+    "max_feature_difference": 0.0,
+    "encoder_weights_verified": true,
+    "best_final_weights_match": true,
+    "feature_consistency_verified": true,
+    "labels_used": false,
+    "test_evaluated": false,
+    "device": "mps",
+    "status": "passed"
+}

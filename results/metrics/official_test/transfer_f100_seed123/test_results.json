@@ -1,0 +1,238 @@
+{
+    "run_name": "transfer_f100_seed123",
+    "method": "ImageNet",
+    "method_id": "transfer",
+    "initialization": "IMAGENET1K_V1",
+    "seed": 123,
+    "label_fraction": 100,
+    "training_samples": 4000,
+    "checkpoint_epoch": 13,
+    "selection_metric": "validation_macro_f1",
+    "evaluation_split": "official_test",
+    "device": "mps",
+    "batch_size": 64,
+    "validation_accuracy": 0.906,
+    "validation_macro_f1": 0.9054330837221316,
+    "test_metrics": {
+        "accuracy": 0.894125,
+        "macro_precision": 0.8940331181352317,
+        "macro_recall": 0.8941250000000001,
+        "macro_f1": 0.8935530729387274,
+        "weighted_f1": 0.8935530729387274,
+        "loss": 0.37651497185230254,
+        "num_samples": 8000,
+        "evaluation_seconds": 2.604372334026266,
+        "evaluation_images_per_second": 3071.757404069904
+    },
+    "class_names": [
+        "airplane",
+        "bird",
+        "car",
+        "cat",
+        "deer",
+        "dog",
+        "horse",
+        "monkey",
+        "ship",
+        "truck"
+    ],
+    "confusion_matrix": [
+        [
+            746,
+            8,
+            2,
+            2,
+            1,
+            1,
+            10,
+            0,
+            23,
+            7
+        ],
+        [
+            4,
+            738,
+            1,
+            13,
+            7,
+            4,
+            5,
+            24,
+            3,
+            1
+        ],
+        [
+            3,
+            0,
+            744,
+            1,
+            0,
+            0,
+            2,
+            0,
+            7,
+            43
+        ],
+        [
+            2,
+            16,
+            0,
+            639,
+            51,
+            53,
+            7,
+            30,
+            2,
+            0
+        ],
+        [
+            2,
+            15,
+            2,
+            15,
+            723,
+            9,
+            20,
+            13,
+            1,
+            0
+        ],
+        [
+            0,
+            13,
+            0,
+            65,
+            27,
+            609,
+            60,
+            23,
+            2,
+            1
+        ],
+        [
+            4,
+            2,
+            1,
+            6,
+            14,
+            24,
+            741,
+            5,
+            0,
+            3
+        ],
+        [
+            2,
+            20,
+            0,
+            31,
+            12,
+            16,
+            9,
+            710,
+            0,
+            0
+        ],
+        [
+            13,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            770,
+            15
+        ],
+        [
+            10,
+            0,
+            21,
+            0,
+            2,
+            0,
+            5,
+            0,
+            29,
+            733
+        ]
+    ],
+    "classification_report": {
+        "airplane": {
+            "precision": 0.9491094147582697,
+            "recall": 0.9325,
+            "f1-score": 0.9407313997477932,
+            "support": 800.0
+        },
+        "bird": {
+            "precision": 0.9088669950738916,
+            "recall": 0.9225,
+            "f1-score": 0.9156327543424317,
+            "support": 800.0
+        },
+        "car": {
+            "precision": 0.9649805447470817,
+            "recall": 0.93,
+            "f1-score": 0.9471674092934437,
+            "support": 800.0
+        },
+        "cat": {
+            "precision": 0.8266494178525227,
+            "recall": 0.79875,
+            "f1-score": 0.8124602670057216,
+            "support": 800.0
+        },
+        "deer": {
+            "precision": 0.8627684964200477,
+            "recall": 0.90375,
+            "f1-score": 0.8827838827838828,
+            "support": 800.0
+        },
+        "dog": {
+            "precision": 0.8505586592178771,
+            "recall": 0.76125,
+            "f1-score": 0.8034300791556728,
+            "support": 800.0
+        },
+        "horse": {
+            "precision": 0.8626309662398137,
+            "recall": 0.92625,
+            "f1-score": 0.8933092224231465,
+            "support": 800.0
+        },
+        "monkey": {
+            "precision": 0.8819875776397516,
+            "recall": 0.8875,
+            "f1-score": 0.8847352024922118,
+            "support": 800.0
+        },
+        "ship": {
+            "precision": 0.9199522102747909,
+            "recall": 0.9625,
+            "f1-score": 0.9407452657299938,
+            "support": 800.0
+        },
+        "truck": {
+            "precision": 0.912826899128269,
+            "recall": 0.91625,
+            "f1-score": 0.9145352464129757,
+            "support": 800.0
+        },
+        "accuracy": 0.894125,
+        "macro avg": {
+            "precision": 0.8940331181352317,
+            "recall": 0.8941250000000001,
+            "f1-score": 0.8935530729387274,
+            "support": 8000.0
+        },
+        "weighted avg": {
+            "precision": 0.8940331181352316,
+            "recall": 0.894125,
+            "f1-score": 0.8935530729387274,
+            "support": 8000.0
+        }
+    },
+    "test_evaluated": true,
+    "status": "completed"
+}

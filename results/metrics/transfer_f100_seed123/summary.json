@@ -1,0 +1,37 @@
+{
+    "experiment_name": "transfer_f100_seed123",
+    "method": "imagenet_finetuning",
+    "pilot": false,
+    "architecture": "resnet18",
+    "pretrained": true,
+    "initialization": "IMAGENET1K_V1",
+    "device": "mps",
+    "seed": 123,
+    "label_fraction": 100,
+    "training_samples": 4000,
+    "validation_samples": 1000,
+    "parameters": {
+        "total": 11181642,
+        "trainable": 11181642
+    },
+    "epochs_requested": 50,
+    "epochs_completed": 23,
+    "early_stopping": true,
+    "best_epoch": 13,
+    "best_validation_metrics": {
+        "accuracy": 0.906,
+        "macro_precision": 0.9062878575377529,
+        "macro_recall": 0.9059999999999999,
+        "macro_f1": 0.9054330837221316,
+        "weighted_f1": 0.9054330837221316,
+        "loss": 0.353428231716156,
+        "num_samples": 1000,
+        "duration_seconds": 0.33455025003058836,
+        "images_per_second": 2989.087588213037
+    },
+    "total_training_seconds": 97.74181949999183,
+    "mean_train_epoch_seconds": 3.6673439602220794,
+    "mean_train_images_per_second": 1090.7076192978027,
+    "test_evaluated": false,
+    "status": "completed"
+}

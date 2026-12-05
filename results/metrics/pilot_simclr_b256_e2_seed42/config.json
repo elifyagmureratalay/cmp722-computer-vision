@@ -1,0 +1,39 @@
+{
+    "experiment": {
+        "name": "simclr",
+        "method": "self_supervised_contrastive",
+        "seed": 42,
+        "pilot": true
+    },
+    "data": {
+        "batch_size": 256,
+        "num_workers": 0,
+        "image_size": 96,
+        "expected_samples": 87447,
+        "drop_last": true
+    },
+    "model": {
+        "architecture": "resnet18",
+        "pretrained": false,
+        "feature_dim": 512,
+        "projection_hidden_dim": 512,
+        "projection_dim": 128
+    },
+    "training": {
+        "epochs": 2,
+        "temperature": 0.5,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "optimizer": "adamw",
+        "scheduler": "cosine_annealing",
+        "min_learning_rate": 1e-06,
+        "precision": "fp32",
+        "checkpoint_every": 1
+    },
+    "output": {
+        "checkpoint_dir": "checkpoints",
+        "metrics_dir": "results/metrics",
+        "figures_dir": "results/figures",
+        "logs_dir": "results/logs"
+    }
+}

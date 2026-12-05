@@ -1,0 +1,128 @@
+{
+    "experiment": "linear_probe_smoke_test",
+    "device": "mps",
+    "seed": 42,
+    "batch_size": 64,
+    "data_split": "train",
+    "initializations": [
+        "random",
+        "imagenet",
+        "simclr"
+    ],
+    "expected_models": 3,
+    "verified_models": 3,
+    "optimizer_steps_per_model": 1,
+    "trainable_parameters_per_model": 5130,
+    "frozen_parameters_per_model": 11176512,
+    "simclr_encoder_epoch": 50,
+    "simclr_encoder_checkpoint": "checkpoints/simclr_b256_e50_seed42/encoder_final.pt",
+    "test_evaluated": false,
+    "validation_evaluated": false,
+    "main_experiment": false,
+    "model_checkpoints_modified": false,
+    "results": [
+        {
+            "initialization": "random",
+            "device": "mps",
+            "seed": 42,
+            "batch_size": 64,
+            "total_parameters": 11181642,
+            "trainable_parameters": 5130,
+            "frozen_parameters": 11176512,
+            "feature_shape": [
+                64,
+                512
+            ],
+            "logits_shape": [
+                64,
+                10
+            ],
+            "initial_loss": 2.4619970321655273,
+            "verified_encoder_state_tensors": 120,
+            "verified_batch_norm_buffers": 60,
+            "updated_classifier_tensors": [
+                "weight",
+                "bias"
+            ],
+            "maximum_feature_difference": 0.0,
+            "encoder_frozen": true,
+            "encoder_eval_mode": true,
+            "encoder_gradients_absent": true,
+            "encoder_state_unchanged": true,
+            "batch_norm_buffers_unchanged": true,
+            "classifier_updated": true,
+            "finite_classifier_gradients": true,
+            "optimizer_scope_verified": true,
+            "status": "passed"
+        },
+        {
+            "initialization": "imagenet",
+            "device": "mps",
+            "seed": 42,
+            "batch_size": 64,
+            "total_parameters": 11181642,
+            "trainable_parameters": 5130,
+            "frozen_parameters": 11176512,
+            "feature_shape": [
+                64,
+                512
+            ],
+            "logits_shape": [
+                64,
+                10
+            ],
+            "initial_loss": 3.3279953002929688,
+            "verified_encoder_state_tensors": 120,
+            "verified_batch_norm_buffers": 60,
+            "updated_classifier_tensors": [
+                "weight",
+                "bias"
+            ],
+            "maximum_feature_difference": 0.0,
+            "encoder_frozen": true,
+            "encoder_eval_mode": true,
+            "encoder_gradients_absent": true,
+            "encoder_state_unchanged": true,
+            "batch_norm_buffers_unchanged": true,
+            "classifier_updated": true,
+            "finite_classifier_gradients": true,
+            "optimizer_scope_verified": true,
+            "status": "passed"
+        },
+        {
+            "initialization": "simclr",
+            "device": "mps",
+            "seed": 42,
+            "batch_size": 64,
+            "total_parameters": 11181642,
+            "trainable_parameters": 5130,
+            "frozen_parameters": 11176512,
+            "feature_shape": [
+                64,
+                512
+            ],
+            "logits_shape": [
+                64,
+                10
+            ],
+            "initial_loss": 2.4567294120788574,
+            "verified_encoder_state_tensors": 120,
+            "verified_batch_norm_buffers": 60,
+            "updated_classifier_tensors": [
+                "weight",
+                "bias"
+            ],
+            "maximum_feature_difference": 0.0,
+            "encoder_frozen": true,
+            "encoder_eval_mode": true,
+            "encoder_gradients_absent": true,
+            "encoder_state_unchanged": true,
+            "batch_norm_buffers_unchanged": true,
+            "classifier_updated": true,
+            "finite_classifier_gradients": true,
+            "optimizer_scope_verified": true,
+            "status": "passed"
+        }
+    ],
+    "status": "passed"
+}

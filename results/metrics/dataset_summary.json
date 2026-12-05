@@ -1,0 +1,76 @@
+{
+    "dataset": "STL-10",
+    "image_size": [
+        96,
+        96
+    ],
+    "channels": 3,
+    "num_classes": 10,
+    "splits": {
+        "train": {
+            "num_samples": 5000,
+            "expected_samples": 5000,
+            "image_size": [
+                96,
+                96
+            ],
+            "image_mode": "RGB",
+            "class_distribution": {
+                "0": 500,
+                "1": 500,
+                "2": 500,
+                "3": 500,
+                "4": 500,
+                "5": 500,
+                "6": 500,
+                "7": 500,
+                "8": 500,
+                "9": 500
+            }
+        },
+        "test": {
+            "num_samples": 8000,
+            "expected_samples": 8000,
+            "image_size": [
+                96,
+                96
+            ],
+            "image_mode": "RGB",
+            "class_distribution": {
+                "0": 800,
+                "1": 800,
+                "2": 800,
+                "3": 800,
+                "4": 800,
+                "5": 800,
+                "6": 800,
+                "7": 800,
+                "8": 800,
+                "9": 800
+            }
+        },
+        "unlabeled": {
+            "num_samples": 100000,
+            "expected_samples": 100000,
+            "image_size": [
+                96,
+                96
+            ],
+            "image_mode": "RGB",
+            "labels_available": false
+        }
+    },
+    "classes": [
+        "airplane",
+        "bird",
+        "car",
+        "cat",
+        "deer",
+        "dog",
+        "horse",
+        "monkey",
+        "ship",
+        "truck"
+    ],
+    "preparation_time_seconds": 1188.198
+}

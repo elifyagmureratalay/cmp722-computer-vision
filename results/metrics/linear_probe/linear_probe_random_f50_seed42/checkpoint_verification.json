@@ -1,0 +1,61 @@
+{
+    "checkpoint_epoch": 32,
+    "evaluation_split": "validation",
+    "validation_samples": 1000,
+    "verified_encoder_tensors": 120,
+    "encoder_state_unchanged": true,
+    "verified_metrics": 6,
+    "metric_comparisons": {
+        "loss": {
+            "expected": 1.989864236831665,
+            "checkpoint_value": 1.989864236831665,
+            "actual": 1.989864236831665,
+            "absolute_difference": 0.0,
+            "tolerance": 0.0001,
+            "passed": true
+        },
+        "accuracy": {
+            "expected": 0.325,
+            "checkpoint_value": 0.325,
+            "actual": 0.325,
+            "absolute_difference": 0.0,
+            "tolerance": 1e-06,
+            "passed": true
+        },
+        "macro_precision": {
+            "expected": 0.3111378497793259,
+            "checkpoint_value": 0.3111378497793259,
+            "actual": 0.3111378497793259,
+            "absolute_difference": 0.0,
+            "tolerance": 1e-06,
+            "passed": true
+        },
+        "macro_recall": {
+            "expected": 0.325,
+            "checkpoint_value": 0.325,
+            "actual": 0.325,
+            "absolute_difference": 0.0,
+            "tolerance": 1e-06,
+            "passed": true
+        },
+        "macro_f1": {
+            "expected": 0.3048903049093827,
+            "checkpoint_value": 0.3048903049093827,
+            "actual": 0.3048903049093827,
+            "absolute_difference": 0.0,
+            "tolerance": 1e-06,
+            "passed": true
+        },
+        "weighted_f1": {
+            "expected": 0.30489030490938274,
+            "checkpoint_value": 0.30489030490938274,
+            "actual": 0.30489030490938274,
+            "absolute_difference": 0.0,
+            "tolerance": 1e-06,
+            "passed": true
+        }
+    },
+    "test_evaluated": false,
+    "status": "passed",
+    "duration_seconds": 0.5386264169937931
+}

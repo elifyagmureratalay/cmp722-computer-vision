@@ -1,0 +1,43 @@
+{
+    "evaluation_split": "validation",
+    "source_experiments": 36,
+    "configurations": 12,
+    "seeds": [
+        42,
+        123,
+        3407
+    ],
+    "standard_deviation": "sample",
+    "checkpoint_verification": "36/36 passed",
+    "figures_generated": 10,
+    "files_generated": 20,
+    "formats": [
+        "png",
+        "pdf"
+    ],
+    "png_dpi": 300,
+    "test_evaluated": false,
+    "generated_files": [
+        "results/figures/label_efficiency/01_label_efficiency_accuracy.png",
+        "results/figures/label_efficiency/01_label_efficiency_accuracy.pdf",
+        "results/figures/label_efficiency/02_label_efficiency_macro_f1.png",
+        "results/figures/label_efficiency/02_label_efficiency_macro_f1.pdf",
+        "results/figures/label_efficiency/03_accuracy_gain_over_scratch.png",
+        "results/figures/label_efficiency/03_accuracy_gain_over_scratch.pdf",
+        "results/figures/label_efficiency/04_accuracy_retention.png",
+        "results/figures/label_efficiency/04_accuracy_retention.pdf",
+        "results/figures/label_efficiency/05_seed_variability.png",
+        "results/figures/label_efficiency/05_seed_variability.pdf",
+        "results/figures/label_efficiency/06_downstream_training_time.png",
+        "results/figures/label_efficiency/06_downstream_training_time.pdf",
+        "results/figures/label_efficiency/07_convergence_analysis.png",
+        "results/figures/label_efficiency/07_convergence_analysis.pdf",
+        "results/figures/label_efficiency/08_accuracy_heatmap.png",
+        "results/figures/label_efficiency/08_accuracy_heatmap.pdf",
+        "results/figures/label_efficiency/09_reduced_label_vs_full_baseline.png",
+        "results/figures/label_efficiency/09_reduced_label_vs_full_baseline.pdf",
+        "results/figures/label_efficiency/10_accuracy_vs_downstream_cost.png",
+        "results/figures/label_efficiency/10_accuracy_vs_downstream_cost.pdf"
+    ],
+    "status": "completed"
+}

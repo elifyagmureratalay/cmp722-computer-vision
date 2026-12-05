@@ -1,0 +1,38 @@
+{
+    "experiment": {
+        "name": "simclr_finetune",
+        "method": "simclr_finetuning",
+        "seed": 3407,
+        "pilot": false
+    },
+    "data": {
+        "label_fraction": 50,
+        "batch_size": 64,
+        "num_workers": 0,
+        "image_size": 96,
+        "num_classes": 10
+    },
+    "model": {
+        "architecture": "resnet18",
+        "pretrained": false,
+        "encoder_checkpoint": "checkpoints/simclr_b256_e50_seed42/encoder_final.pt",
+        "encoder_checkpoint_epoch": 50
+    },
+    "training": {
+        "epochs": 50,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "optimizer": "adamw",
+        "loss": "cross_entropy",
+        "scheduler": "cosine_annealing",
+        "min_learning_rate": 1e-06,
+        "early_stopping_patience": 10,
+        "selection_metric": "macro_f1"
+    },
+    "output": {
+        "checkpoint_dir": "checkpoints",
+        "metrics_dir": "results/metrics",
+        "figures_dir": "results/figures",
+        "logs_dir": "results/logs"
+    }
+}

@@ -1,0 +1,135 @@
+{
+    "experiment": "linear_probe_visualization",
+    "evaluation_split": "validation",
+    "validated_linear_probe_runs": 36,
+    "validated_aggregated_configurations": 12,
+    "validated_encoder_comparisons": 12,
+    "validated_full_training_comparisons": 12,
+    "validated_reduced_label_comparisons": 9,
+    "source_consistency_checks": 6,
+    "initializations": [
+        "random",
+        "imagenet",
+        "simclr"
+    ],
+    "label_fractions": [
+        10,
+        25,
+        50,
+        100
+    ],
+    "seeds": [
+        42,
+        123,
+        3407
+    ],
+    "standard_deviation": "sample_ddof_1",
+    "error_bar_definition": "sample_standard_deviation",
+    "expected_figures": 10,
+    "generated_figures": 10,
+    "verified_image_files": 20,
+    "png_files": 10,
+    "pdf_files": 10,
+    "png_dpi": 300,
+    "pdf_format": "vector",
+    "figure_registry": [
+        {
+            "figure": "01_linear_probe_accuracy",
+            "png": "results/figures/linear_probe/aggregated/01_linear_probe_accuracy.png",
+            "pdf": "results/figures/linear_probe/aggregated/01_linear_probe_accuracy.pdf",
+            "png_bytes": 142255,
+            "pdf_bytes": 32036,
+            "png_dpi": 300,
+            "status": "completed"
+        },
+        {
+            "figure": "02_linear_probe_macro_f1",
+            "png": "results/figures/linear_probe/aggregated/02_linear_probe_macro_f1.png",
+            "pdf": "results/figures/linear_probe/aggregated/02_linear_probe_macro_f1.pdf",
+            "png_bytes": 137540,
+            "pdf_bytes": 25559,
+            "png_dpi": 300,
+            "status": "completed"
+        },
+        {
+            "figure": "03_accuracy_gain_over_random",
+            "png": "results/figures/linear_probe/aggregated/03_accuracy_gain_over_random.png",
+            "pdf": "results/figures/linear_probe/aggregated/03_accuracy_gain_over_random.pdf",
+            "png_bytes": 140506,
+            "pdf_bytes": 31224,
+            "png_dpi": 300,
+            "status": "completed"
+        },
+        {
+            "figure": "04_accuracy_retention",
+            "png": "results/figures/linear_probe/aggregated/04_accuracy_retention.png",
+            "pdf": "results/figures/linear_probe/aggregated/04_accuracy_retention.pdf",
+            "png_bytes": 164011,
+            "pdf_bytes": 27171,
+            "png_dpi": 300,
+            "status": "completed"
+        },
+        {
+            "figure": "05_seed_variability",
+            "png": "results/figures/linear_probe/aggregated/05_seed_variability.png",
+            "pdf": "results/figures/linear_probe/aggregated/05_seed_variability.pdf",
+            "png_bytes": 233915,
+            "pdf_bytes": 37643,
+            "png_dpi": 300,
+            "status": "completed"
+        },
+        {
+            "figure": "06_linear_probe_vs_full_training",
+            "png": "results/figures/linear_probe/aggregated/06_linear_probe_vs_full_training.png",
+            "pdf": "results/figures/linear_probe/aggregated/06_linear_probe_vs_full_training.pdf",
+            "png_bytes": 236312,
+            "pdf_bytes": 37005,
+            "png_dpi": 300,
+            "status": "completed"
+        },
+        {
+            "figure": "07_full_training_performance_gain",
+            "png": "results/figures/linear_probe/aggregated/07_full_training_performance_gain.png",
+            "pdf": "results/figures/linear_probe/aggregated/07_full_training_performance_gain.pdf",
+            "png_bytes": 122143,
+            "pdf_bytes": 31777,
+            "png_dpi": 300,
+            "status": "completed"
+        },
+        {
+            "figure": "08_downstream_training_time",
+            "png": "results/figures/linear_probe/aggregated/08_downstream_training_time.png",
+            "pdf": "results/figures/linear_probe/aggregated/08_downstream_training_time.pdf",
+            "png_bytes": 180481,
+            "pdf_bytes": 32577,
+            "png_dpi": 300,
+            "status": "completed"
+        },
+        {
+            "figure": "09_accuracy_heatmap",
+            "png": "results/figures/linear_probe/aggregated/09_accuracy_heatmap.png",
+            "pdf": "results/figures/linear_probe/aggregated/09_accuracy_heatmap.pdf",
+            "png_bytes": 170170,
+            "pdf_bytes": 32343,
+            "png_dpi": 300,
+            "status": "completed"
+        },
+        {
+            "figure": "10_accuracy_vs_training_cost",
+            "png": "results/figures/linear_probe/aggregated/10_accuracy_vs_training_cost.png",
+            "pdf": "results/figures/linear_probe/aggregated/10_accuracy_vs_training_cost.pdf",
+            "png_bytes": 253221,
+            "pdf_bytes": 30377,
+            "png_dpi": 300,
+            "status": "completed"
+        }
+    ],
+    "pretraining_cost_included": false,
+    "model_retraining": false,
+    "model_reevaluation": false,
+    "test_evaluated": false,
+    "supplementary": true,
+    "manual_visual_inspection": "pending",
+    "duration_seconds": 2.696903292031493,
+    "status": "completed"
+}

@@ -1,0 +1,39 @@
+{
+    "experiment_name": "pilot_simclr_finetune_f100_seed42",
+    "method": "simclr_finetuning",
+    "pilot": true,
+    "architecture": "resnet18",
+    "pretrained": false,
+    "initialization": "simclr",
+    "device": "mps",
+    "seed": 42,
+    "label_fraction": 100,
+    "training_samples": 4000,
+    "validation_samples": 1000,
+    "parameters": {
+        "total": 11181642,
+        "trainable": 11181642
+    },
+    "epochs_requested": 5,
+    "epochs_completed": 5,
+    "early_stopping": false,
+    "best_epoch": 5,
+    "best_validation_metrics": {
+        "accuracy": 0.703,
+        "macro_precision": 0.7000382378202517,
+        "macro_recall": 0.7030000000000001,
+        "macro_f1": 0.7005068854524461,
+        "weighted_f1": 0.7005068854524461,
+        "loss": 0.8210880627632141,
+        "num_samples": 1000,
+        "duration_seconds": 0.34566470904974267,
+        "images_per_second": 2892.9768466936425
+    },
+    "total_training_seconds": 22.332396332989447,
+    "mean_train_epoch_seconds": 3.7628328084014355,
+    "mean_train_images_per_second": 1063.0288943662422,
+    "test_evaluated": false,
+    "status": "completed",
+    "encoder_checkpoint": "checkpoints/simclr_b256_e50_seed42/encoder_final.pt",
+    "encoder_checkpoint_epoch": 50
+}

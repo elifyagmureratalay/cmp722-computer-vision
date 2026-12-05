@@ -1,0 +1,34 @@
+{
+    "experiment": "baseline_f100_seed42",
+    "checkpoint_epoch": 40,
+    "device": "mps",
+    "comparisons": {
+        "loss": {
+            "expected": 1.2924129571914673,
+            "actual": 1.2924129571914673,
+            "passed": true
+        },
+        "accuracy": {
+            "expected": 0.704,
+            "actual": 0.704,
+            "passed": true
+        },
+        "macro_f1": {
+            "expected": 0.7019401983715452,
+            "actual": 0.7019401983715452,
+            "passed": true
+        },
+        "macro_precision": {
+            "expected": 0.7019181700057066,
+            "actual": 0.7019181700057066,
+            "passed": true
+        },
+        "macro_recall": {
+            "expected": 0.704,
+            "actual": 0.704,
+            "passed": true
+        }
+    },
+    "test_evaluated": false,
+    "status": "passed"
+}

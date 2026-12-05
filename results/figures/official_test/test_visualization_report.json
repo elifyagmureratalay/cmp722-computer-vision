@@ -1,0 +1,55 @@
+{
+    "evaluation_split": "official_test",
+    "source_experiments": 36,
+    "configurations": 12,
+    "seeds": [
+        42,
+        123,
+        3407
+    ],
+    "label_fractions": [
+        10,
+        25,
+        50,
+        100
+    ],
+    "standard_deviation": "sample",
+    "ddof": 1,
+    "error_bar_definition": "mean_plus_minus_one_sd",
+    "test_prediction_metric_checks": 180,
+    "figures_generated": 10,
+    "files_generated": 20,
+    "formats": [
+        "png",
+        "pdf"
+    ],
+    "png_dpi": 300,
+    "training_cost_definition": "downstream_only",
+    "model_retraining": false,
+    "model_reevaluation": false,
+    "manual_visual_inspection": "pending",
+    "test_evaluated": true,
+    "generated_files": [
+        "results/figures/official_test/01_test_label_efficiency_accuracy.png",
+        "results/figures/official_test/01_test_label_efficiency_accuracy.pdf",
+        "results/figures/official_test/02_test_label_efficiency_macro_f1.png",
+        "results/figures/official_test/02_test_label_efficiency_macro_f1.pdf",
+        "results/figures/official_test/03_test_accuracy_gain_over_scratch.png",
+        "results/figures/official_test/03_test_accuracy_gain_over_scratch.pdf",
+        "results/figures/official_test/04_test_accuracy_retention.png",
+        "results/figures/official_test/04_test_accuracy_retention.pdf",
+        "results/figures/official_test/05_test_seed_variability.png",
+        "results/figures/official_test/05_test_seed_variability.pdf",
+        "results/figures/official_test/06_validation_vs_test_accuracy.png",
+        "results/figures/official_test/06_validation_vs_test_accuracy.pdf",
+        "results/figures/official_test/07_validation_test_gap.png",
+        "results/figures/official_test/07_validation_test_gap.pdf",
+        "results/figures/official_test/08_test_accuracy_heatmap.png",
+        "results/figures/official_test/08_test_accuracy_heatmap.pdf",
+        "results/figures/official_test/09_test_reduced_label_vs_full_baseline.png",
+        "results/figures/official_test/09_test_reduced_label_vs_full_baseline.pdf",
+        "results/figures/official_test/10_test_accuracy_vs_downstream_cost.png",
+        "results/figures/official_test/10_test_accuracy_vs_downstream_cost.pdf"
+    ],
+    "status": "completed"
+}

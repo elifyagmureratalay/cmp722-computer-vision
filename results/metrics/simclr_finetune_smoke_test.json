@@ -1,0 +1,17 @@
+{
+    "architecture": "resnet18",
+    "initialization": "simclr",
+    "encoder_checkpoint": "checkpoints/simclr_b256_e50_seed42/encoder_final.pt",
+    "encoder_epoch": 50,
+    "device": "mps",
+    "parameters": {
+        "total": 11181642,
+        "trainable": 11181642
+    },
+    "max_feature_difference": 0.0,
+    "initial_loss": 2.492171287536621,
+    "encoder_updated": true,
+    "classifier_updated": true,
+    "test_evaluated": false,
+    "status": "passed"
+}

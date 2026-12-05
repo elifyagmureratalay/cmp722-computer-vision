@@ -1,0 +1,44 @@
+{
+    "experiment": "transfer_f100_seed42",
+    "method": "imagenet_finetuning",
+    "initialization": "IMAGENET1K_V1",
+    "checkpoint_epoch": 17,
+    "epochs_completed": 27,
+    "early_stopping": true,
+    "early_stopping_verified": true,
+    "device": "mps",
+    "comparisons": {
+        "loss": {
+            "expected": 0.36257305669784545,
+            "actual": 0.36257305669784545,
+            "summary_matches_checkpoint": true,
+            "passed": true
+        },
+        "accuracy": {
+            "expected": 0.903,
+            "actual": 0.903,
+            "summary_matches_checkpoint": true,
+            "passed": true
+        },
+        "macro_f1": {
+            "expected": 0.9028573954220409,
+            "actual": 0.9028573954220409,
+            "summary_matches_checkpoint": true,
+            "passed": true
+        },
+        "macro_precision": {
+            "expected": 0.903504025357801,
+            "actual": 0.903504025357801,
+            "summary_matches_checkpoint": true,
+            "passed": true
+        },
+        "macro_recall": {
+            "expected": 0.9030000000000001,
+            "actual": 0.9030000000000001,
+            "summary_matches_checkpoint": true,
+            "passed": true
+        }
+    },
+    "test_evaluated": false,
+    "status": "passed"
+}

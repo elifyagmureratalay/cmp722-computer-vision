@@ -1,0 +1,25 @@
+{
+    "expected_models": 36,
+    "evaluated_models": 36,
+    "test_samples_per_model": 8000,
+    "total_image_evaluations": 288000,
+    "evaluation_split": "official_test",
+    "seeds": [
+        42,
+        123,
+        3407
+    ],
+    "label_fractions": [
+        10,
+        25,
+        50,
+        100
+    ],
+    "selection_metric": "validation_macro_f1",
+    "model_retraining": false,
+    "checkpoint_modification": false,
+    "device": "mps",
+    "duration_seconds": 108.45109049999155,
+    "test_evaluated": true,
+    "status": "completed"
+}

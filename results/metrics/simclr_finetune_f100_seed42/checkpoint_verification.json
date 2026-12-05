@@ -1,0 +1,51 @@
+{
+    "experiment": "simclr_finetune_f100_seed42",
+    "method": "simclr_finetuning",
+    "initialization": "simclr",
+    "encoder_pretraining_epoch": 50,
+    "checkpoint_epoch": 44,
+    "epochs_completed": 50,
+    "early_stopping": false,
+    "best_checkpoint_selection_verified": true,
+    "device": "mps",
+    "validation_samples": 1000,
+    "comparisons": {
+        "loss": {
+            "expected": 0.7639512825012207,
+            "actual": 0.7639512825012207,
+            "absolute_difference": 0.0,
+            "tolerance": 0.0001,
+            "passed": true
+        },
+        "accuracy": {
+            "expected": 0.785,
+            "actual": 0.785,
+            "absolute_difference": 0.0,
+            "tolerance": 1e-06,
+            "passed": true
+        },
+        "macro_f1": {
+            "expected": 0.7846056164324026,
+            "actual": 0.7846056164324026,
+            "absolute_difference": 0.0,
+            "tolerance": 1e-06,
+            "passed": true
+        },
+        "macro_precision": {
+            "expected": 0.7874541422015826,
+            "actual": 0.7874541422015826,
+            "absolute_difference": 0.0,
+            "tolerance": 1e-06,
+            "passed": true
+        },
+        "macro_recall": {
+            "expected": 0.7849999999999999,
+            "actual": 0.7849999999999999,
+            "absolute_difference": 0.0,
+            "tolerance": 1e-06,
+            "passed": true
+        }
+    },
+    "test_evaluated": false,
+    "status": "passed"
+}

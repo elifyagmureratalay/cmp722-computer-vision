@@ -1,0 +1,18 @@
+{
+    "method": "SHA-256 exact pixel matching",
+    "partition_sizes": {
+        "train": 4000,
+        "validation": 1000,
+        "test": 8000,
+        "clean_unlabeled": 87447
+    },
+    "cross_split_overlap": {
+        "train_vs_validation": 0,
+        "train_vs_test": 0,
+        "train_vs_clean_unlabeled": 0,
+        "validation_vs_test": 0,
+        "validation_vs_clean_unlabeled": 0,
+        "test_vs_clean_unlabeled": 0
+    },
+    "status": "passed"
+}

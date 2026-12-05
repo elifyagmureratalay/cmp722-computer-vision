@@ -1,0 +1,14 @@
+{
+    "architecture": "resnet18",
+    "initialization": "IMAGENET1K_V1",
+    "device": "mps",
+    "parameters": {
+        "total": 11181642,
+        "trainable": 11181642
+    },
+    "loss": 2.6516175270080566,
+    "pretrained_initialization_check": true,
+    "encoder_updated": true,
+    "classifier_updated": true,
+    "status": "passed"
+}

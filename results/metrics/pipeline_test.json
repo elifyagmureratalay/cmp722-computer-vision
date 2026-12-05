@@ -1,0 +1,43 @@
+{
+    "device": "mps",
+    "seed": 42,
+    "label_fraction_test": "passed",
+    "validation_transform_test": "passed",
+    "supervised_training": {
+        "batch_size": 64,
+        "output_shape": [
+            64,
+            10
+        ],
+        "loss": 2.4113430976867676,
+        "training_step_seconds": 3.099551875027828,
+        "weights_updated": true,
+        "parameters": {
+            "total": 11181642,
+            "trainable": 11181642
+        },
+        "status": "passed"
+    },
+    "ssl_pipeline": {
+        "clean_ssl_images": 87447,
+        "batch_size": 128,
+        "view_one_shape": [
+            128,
+            3,
+            96,
+            96
+        ],
+        "view_two_shape": [
+            128,
+            3,
+            96,
+            96
+        ],
+        "encoder_output_shape": [
+            16,
+            512
+        ],
+        "status": "passed"
+    },
+    "status": "passed"
+}
